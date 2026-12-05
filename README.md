@@ -1111,6 +1111,7 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Widejoin](https://widejoin.com/)** – WordPress MCP server: Claude Code, Cursor and other MCP clients get typed tools for 8 page builders, WooCommerce and 4 SEO plugins, with every change recorded and most undoable in one call. Hosted endpoint `https://widejoin.com/mcp` plus a free WordPress plugin; free tier available.
 
 ---
+- **[GenMagic MCP](https://genmagic.co/mcp)** - Hosted Streamable HTTP and stdio (`npx -y genmagic-mcp`) MCP server giving coding agents access to 450+ pay-as-you-go AI image, video, speech, and music models from one API key.
 
 ## Related Lists
 
